@@ -1,0 +1,23 @@
+{
+  "name": "cloud-task-api",
+  "version": "1.0.0",
+  "description": "Containerised REST API demonstrating Docker, Kubernetes and CI/CD",
+  "main": "src/server.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.3"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
