@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: cloud-task-api-config
+  labels:
+    app: cloud-task-api
+data:
+  PORT: "3000"
+  NODE_ENV: "production"
